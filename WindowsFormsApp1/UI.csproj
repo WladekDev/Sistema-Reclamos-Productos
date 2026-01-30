@@ -1,0 +1,241 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Project ToolsVersion="15.0" xmlns="http://schemas.microsoft.com/developer/msbuild/2003">
+  <Import Project="$(MSBuildExtensionsPath)\$(MSBuildToolsVersion)\Microsoft.Common.props" Condition="Exists('$(MSBuildExtensionsPath)\$(MSBuildToolsVersion)\Microsoft.Common.props')" />
+  <PropertyGroup>
+    <Configuration Condition=" '$(Configuration)' == '' ">Debug</Configuration>
+    <Platform Condition=" '$(Platform)' == '' ">AnyCPU</Platform>
+    <ProjectGuid>{ED86EB09-8FB8-4091-B7DF-8B743DC75ECD}</ProjectGuid>
+    <OutputType>WinExe</OutputType>
+    <RootNamespace>WindowsFormsApp1</RootNamespace>
+    <AssemblyName>WindowsFormsApp1</AssemblyName>
+    <TargetFrameworkVersion>v4.7.2</TargetFrameworkVersion>
+    <FileAlignment>512</FileAlignment>
+    <AutoGenerateBindingRedirects>true</AutoGenerateBindingRedirects>
+    <Deterministic>true</Deterministic>
+  </PropertyGroup>
+  <PropertyGroup Condition=" '$(Configuration)|$(Platform)' == 'Debug|AnyCPU' ">
+    <PlatformTarget>AnyCPU</PlatformTarget>
+    <DebugSymbols>true</DebugSymbols>
+    <DebugType>full</DebugType>
+    <Optimize>false</Optimize>
+    <OutputPath>bin\Debug\</OutputPath>
+    <DefineConstants>DEBUG;TRACE</DefineConstants>
+    <ErrorReport>prompt</ErrorReport>
+    <WarningLevel>4</WarningLevel>
+  </PropertyGroup>
+  <PropertyGroup Condition=" '$(Configuration)|$(Platform)' == 'Release|AnyCPU' ">
+    <PlatformTarget>AnyCPU</PlatformTarget>
+    <DebugType>pdbonly</DebugType>
+    <Optimize>true</Optimize>
+    <OutputPath>bin\Release\</OutputPath>
+    <DefineConstants>TRACE</DefineConstants>
+    <ErrorReport>prompt</ErrorReport>
+    <WarningLevel>4</WarningLevel>
+  </PropertyGroup>
+  <ItemGroup>
+    <Reference Include="System" />
+    <Reference Include="System.Core" />
+    <Reference Include="System.Windows.Forms.DataVisualization" />
+    <Reference Include="System.Xml.Linq" />
+    <Reference Include="System.Data.DataSetExtensions" />
+    <Reference Include="Microsoft.CSharp" />
+    <Reference Include="System.Data" />
+    <Reference Include="System.Deployment" />
+    <Reference Include="System.Drawing" />
+    <Reference Include="System.Net.Http" />
+    <Reference Include="System.Windows.Forms" />
+    <Reference Include="System.Xml" />
+  </ItemGroup>
+  <ItemGroup>
+    <Compile Include="Almacen.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Almacen.Designer.cs">
+      <DependentUpon>Almacen.cs</DependentUpon>
+    </Compile>
+    <Compile Include="FormChart.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="FormChart.Designer.cs">
+      <DependentUpon>FormChart.cs</DependentUpon>
+    </Compile>
+    <Compile Include="FormMensajes.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="FormMensajes.Designer.cs">
+      <DependentUpon>FormMensajes.cs</DependentUpon>
+    </Compile>
+    <Compile Include="FormRecuperar.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="FormRecuperar.Designer.cs">
+      <DependentUpon>FormRecuperar.cs</DependentUpon>
+    </Compile>
+    <Compile Include="FormRegistrarse.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="FormRegistrarse.Designer.cs">
+      <DependentUpon>FormRegistrarse.cs</DependentUpon>
+    </Compile>
+    <Compile Include="FormVerLog.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="FormVerLog.Designer.cs">
+      <DependentUpon>FormVerLog.cs</DependentUpon>
+    </Compile>
+    <Compile Include="FormVerPuntuaciones.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="FormVerPuntuaciones.Designer.cs">
+      <DependentUpon>FormVerPuntuaciones.cs</DependentUpon>
+    </Compile>
+    <Compile Include="IdiomaHelper.cs" />
+    <Compile Include="ListaClientes.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="ListaClientes.Designer.cs">
+      <DependentUpon>ListaClientes.cs</DependentUpon>
+    </Compile>
+    <Compile Include="ListaVendedores.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="ListaVendedores.Designer.cs">
+      <DependentUpon>ListaVendedores.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Login.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Login.Designer.cs">
+      <DependentUpon>Login.cs</DependentUpon>
+    </Compile>
+    <Compile Include="FormPrincipal.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="FormPrincipal.Designer.cs">
+      <DependentUpon>FormPrincipal.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Program.cs" />
+    <Compile Include="Properties\AssemblyInfo.cs" />
+    <Compile Include="Puntuaciones.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Puntuaciones.Designer.cs">
+      <DependentUpon>Puntuaciones.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Reclamo.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Reclamo.Designer.cs">
+      <DependentUpon>Reclamo.cs</DependentUpon>
+    </Compile>
+    <Compile Include="RevisarReclamos.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="RevisarReclamos.Designer.cs">
+      <DependentUpon>RevisarReclamos.cs</DependentUpon>
+    </Compile>
+    <Compile Include="CargarProductos.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="CargarProductos.Designer.cs">
+      <DependentUpon>CargarProductos.cs</DependentUpon>
+    </Compile>
+    <Compile Include="UCProductos.cs">
+      <SubType>UserControl</SubType>
+    </Compile>
+    <Compile Include="UCProductos.Designer.cs">
+      <DependentUpon>UCProductos.cs</DependentUpon>
+    </Compile>
+    <Compile Include="UC_ReclamosProductos.cs">
+      <SubType>UserControl</SubType>
+    </Compile>
+    <Compile Include="UC_ReclamosProductos.Designer.cs">
+      <DependentUpon>UC_ReclamosProductos.cs</DependentUpon>
+    </Compile>
+    <EmbeddedResource Include="Almacen.resx">
+      <DependentUpon>Almacen.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="CargarProductos.resx">
+      <DependentUpon>CargarProductos.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="FormChart.resx">
+      <DependentUpon>FormChart.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="FormMensajes.resx">
+      <DependentUpon>FormMensajes.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="FormRecuperar.resx">
+      <DependentUpon>FormRecuperar.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="FormRegistrarse.resx">
+      <DependentUpon>FormRegistrarse.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="FormVerLog.resx">
+      <DependentUpon>FormVerLog.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="FormVerPuntuaciones.resx">
+      <DependentUpon>FormVerPuntuaciones.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="ListaClientes.resx">
+      <DependentUpon>ListaClientes.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="ListaVendedores.resx">
+      <DependentUpon>ListaVendedores.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Login.resx">
+      <DependentUpon>Login.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="FormPrincipal.resx">
+      <DependentUpon>FormPrincipal.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Properties\Resources.en.resx" />
+    <EmbeddedResource Include="Properties\Resources.resx">
+      <Generator>ResXFileCodeGenerator</Generator>
+      <LastGenOutput>Resources.Designer.cs</LastGenOutput>
+      <SubType>Designer</SubType>
+    </EmbeddedResource>
+    <Compile Include="Properties\Resources.Designer.cs">
+      <AutoGen>True</AutoGen>
+      <DependentUpon>Resources.resx</DependentUpon>
+    </Compile>
+    <EmbeddedResource Include="Puntuaciones.resx">
+      <DependentUpon>Puntuaciones.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Reclamo.resx">
+      <DependentUpon>Reclamo.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="RevisarReclamos.resx">
+      <DependentUpon>RevisarReclamos.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="UCProductos.resx">
+      <DependentUpon>UCProductos.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="UC_ReclamosProductos.resx">
+      <DependentUpon>UC_ReclamosProductos.cs</DependentUpon>
+    </EmbeddedResource>
+    <None Include="DiagramaDeClases.cd" />
+    <None Include="Properties\Settings.settings">
+      <Generator>SettingsSingleFileGenerator</Generator>
+      <LastGenOutput>Settings.Designer.cs</LastGenOutput>
+    </None>
+    <Compile Include="Properties\Settings.Designer.cs">
+      <AutoGen>True</AutoGen>
+      <DependentUpon>Settings.settings</DependentUpon>
+      <DesignTimeSharedInput>True</DesignTimeSharedInput>
+    </Compile>
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="App.config" />
+  </ItemGroup>
+  <ItemGroup>
+    <ProjectReference Include="..\BE\BE.csproj">
+      <Project>{78a3420a-e13d-4b5f-b6c2-c5104c19c6f1}</Project>
+      <Name>BE</Name>
+    </ProjectReference>
+    <ProjectReference Include="..\BLL\BLL.csproj">
+      <Project>{bc429c17-65ac-44c9-b5e2-77acb32b7b6b}</Project>
+      <Name>BLL</Name>
+    </ProjectReference>
+  </ItemGroup>
+  <Import Project="$(MSBuildToolsPath)\Microsoft.CSharp.targets" />
+</Project>
